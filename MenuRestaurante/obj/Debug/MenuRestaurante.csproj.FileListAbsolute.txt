@@ -1,0 +1,8 @@
+C:\Users\TheWichol45\source\repos\MenuRestaurante\MenuRestaurante\bin\Debug\MenuRestaurante.exe.config
+C:\Users\TheWichol45\source\repos\MenuRestaurante\MenuRestaurante\bin\Debug\MenuRestaurante.exe
+C:\Users\TheWichol45\source\repos\MenuRestaurante\MenuRestaurante\bin\Debug\MenuRestaurante.pdb
+C:\Users\TheWichol45\source\repos\MenuRestaurante\MenuRestaurante\obj\Debug\MenuRestaurante.csproj.AssemblyReference.cache
+C:\Users\TheWichol45\source\repos\MenuRestaurante\MenuRestaurante\obj\Debug\MenuRestaurante.csproj.CoreCompileInputs.cache
+C:\Users\TheWichol45\source\repos\MenuRestaurante\MenuRestaurante\obj\Debug\MenuRestaurante.exe
+C:\Users\TheWichol45\source\repos\MenuRestaurante\MenuRestaurante\obj\Debug\MenuRestaurante.pdb
+C:\Users\TheWichol45\source\repos\MenuRestaurante\MenuRestaurante\obj\Debug\MenuRestaurante.exe.config
