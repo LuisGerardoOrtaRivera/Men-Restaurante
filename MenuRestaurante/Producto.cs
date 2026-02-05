@@ -21,7 +21,7 @@ namespace MenuRestaurante
 
         public void MostrarInfo() 
         {
-            Console.WriteLine("{Id}. {Nombre}- ${Precio}");
+            Console.WriteLine($"{Id}. {Nombre}- ${Precio}");
         }
     }
 }

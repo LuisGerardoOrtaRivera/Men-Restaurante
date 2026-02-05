@@ -7,11 +7,11 @@
       "RelativeMoniker": "D:0:0:{3760CA25-EF5D-40B3-A12F-45038E30E5C1}|MenuRestaurante\\MenuRestaurante.csproj|solutionrelative:menurestaurante\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3760CA25-EF5D-40B3-A12F-45038E30E5C1}|MenuRestaurante\\MenuRestaurante.csproj|c:\\users\\thewichol45\\source\\repos\\menurestaurante\\menurestaurante\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3760CA25-EF5D-40B3-A12F-45038E30E5C1}|MenuRestaurante\\MenuRestaurante.csproj|C:\\Users\\TheWichol45\\source\\repos\\MenuRestaurante\\menurestaurante\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3760CA25-EF5D-40B3-A12F-45038E30E5C1}|MenuRestaurante\\MenuRestaurante.csproj|solutionrelative:menurestaurante\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3760CA25-EF5D-40B3-A12F-45038E30E5C1}|MenuRestaurante\\MenuRestaurante.csproj|c:\\users\\thewichol45\\source\\repos\\menurestaurante\\menurestaurante\\orden.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3760CA25-EF5D-40B3-A12F-45038E30E5C1}|MenuRestaurante\\MenuRestaurante.csproj|C:\\Users\\TheWichol45\\source\\repos\\MenuRestaurante\\menurestaurante\\orden.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3760CA25-EF5D-40B3-A12F-45038E30E5C1}|MenuRestaurante\\MenuRestaurante.csproj|solutionrelative:menurestaurante\\orden.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -32,10 +32,9 @@
               "RelativeDocumentMoniker": "MenuRestaurante\\Orden.cs",
               "ToolTip": "C:\\Users\\TheWichol45\\source\\repos\\MenuRestaurante\\MenuRestaurante\\Orden.cs",
               "RelativeToolTip": "MenuRestaurante\\Orden.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAswBkAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T06:27:33.008Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-04T06:27:33.008Z"
             },
             {
               "$type": "Document",
@@ -45,10 +44,9 @@
               "RelativeDocumentMoniker": "MenuRestaurante\\Producto.cs",
               "ToolTip": "C:\\Users\\TheWichol45\\source\\repos\\MenuRestaurante\\MenuRestaurante\\Producto.cs",
               "RelativeToolTip": "MenuRestaurante\\Producto.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T06:27:13.203Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-04T06:27:13.203Z"
             },
             {
               "$type": "Document",
@@ -56,9 +54,9 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\TheWichol45\\source\\repos\\MenuRestaurante\\MenuRestaurante\\Program.cs",
               "RelativeDocumentMoniker": "MenuRestaurante\\Program.cs",
-              "ToolTip": "C:\\Users\\TheWichol45\\source\\repos\\MenuRestaurante\\MenuRestaurante\\Program.cs",
-              "RelativeToolTip": "MenuRestaurante\\Program.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBYAAAAxAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\TheWichol45\\source\\repos\\MenuRestaurante\\MenuRestaurante\\Program.cs*",
+              "RelativeToolTip": "MenuRestaurante\\Program.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCQAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-04T06:25:04.905Z",
               "EditorCaption": ""

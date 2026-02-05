@@ -12,9 +12,11 @@ namespace MenuRestaurante
         {
             List<Producto> menu = new List<Producto>
         {
-            new Producto(1, "Tacos", 50),
+            new Producto(1, "Tacos", 40),
             new Producto(2, "Hamburguesa", 80),
-            new Producto(3, "Refresco", 20)
+            new Producto(3, "Refresco", 20),
+            new Producto(4,"Pizza",75),
+            new Producto(5,"Torta",45)
         };
 
             Orden orden = new Orden { IdOrden = 1 };
@@ -22,7 +24,7 @@ namespace MenuRestaurante
             Console.WriteLine("=== Menú del Restaurante ===");
             foreach (var p in menu) p.MostrarInfo();
 
-            Console.WriteLine("Seleccione productos por Id (0 para terminar):");
+            Console.WriteLine("Seleccione productos por Id(numero) (0 para terminar):");
             int opcion;
             do
             {
@@ -32,6 +34,7 @@ namespace MenuRestaurante
             } while (opcion != 0);
 
             orden.MostrarOrden();
+            Console.ReadKey();
 
         }
     }

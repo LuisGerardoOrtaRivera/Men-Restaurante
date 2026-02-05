@@ -11,6 +11,8 @@ namespace MenuRestaurante
         public int IdOrden { get; set; }
         public List<Producto> Productos { get; set; } = new List<Producto>();
 
+        public Orden() { }
+
         public void AgregarProducto(Producto p) 
         {
             Productos.Add(p);
